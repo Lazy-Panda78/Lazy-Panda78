@@ -1,73 +1,62 @@
-<!--
-  ___      _                ____           _           
- | _ ) ___| |__  ___  ___  | __ ) _ __ ___| |__  _ __  
- | _ \/ _ \ '_ \/ _ \/ _ \ |  _ \| '__/ _ \ '_ \| '_ \ 
- |___/\___/_.__/\___/\___/ |____/|_|  \___/_.__/|_| |_|
-  
-     “Coding today, shaping tomorrow.” 🚀
--->
-
-## 👋 Hey there, I’m **Lazy-Panda78**
-> Passionate developer | Always learning | Ship-it mindset
+<!-- Banner -->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=30&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Hey!+I'm+Lazy-Panda78;Full-Stack+Developer;Open-Source+Contributor;Always+Learning+%26+Building" alt="Typing SVG" />
+</p>
 
 ---
 
-### 🔭 I’m working on
-- Building cool **TypeScript / JavaScript** projects  
-- Exploring AI-assisted tools and modern web stacks  
-- Improving code quality: setting up tests, CI/CD, clean architecture  
+<!-- 3D Contribution Graph -->
+<p align="center">
+  <img src="https://github.com/ashutosh00710/github-readme-activity-graph/blob/main/github-contribution-grid-snake.svg" alt="snake animation" />
+</p>
 
 ---
 
-### 🌱 I’m currently learning
-| Area | Focus |
-|------|--------|
-| Backend / APIs | Node.js, Express, REST & GraphQL |
-| Frontend | React / Vue.js + state management tools |
-| DevOps / Deployment | Docker, GitHub Actions, AWS / DigitalOcean |
+## 🐼 Lazy-Panda78 | Code. Build. Repeat.  
+
+> 💻 *“Turning caffeine into code & problems into solutions.”* 🚀  
 
 ---
 
-### 💡 What I’m proud of
-- Projects like **SkillCred_Quiz_Creator** ― an AI-based quiz generator in TypeScript  
-- Contributed to mental health support tools (e.g. SHI_Mindspace)  
-- Bridging learning & coding: interactive tools + calculators  
+### 🔮 Tech Stack & Tools  
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,express,react,java,html,css,tailwind,docker,git,github,linux,vscode" />
+</p>
 
 ---
 
-### 🤝 I’m looking to collaborate on
-- Open source frontend & tooling projects  
-- AI / ML integration into real-world tools  
-- Anything that pushes me out of my comfort zone 🚀  
+### 📊 GitHub Stats  
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Lazy-Panda78&show_icons=true&theme=tokyonight&hide_border=true" height="180em"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lazy-Panda78&layout=compact&theme=tokyonight&hide_border=true" height="180em"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Lazy-Panda78&theme=tokyonight&hide_border=true" height="180em"/>
+</p>
 
 ---
 
-### 📫 How to reach me
-- Email: `your.email@example.com` *(replace with your preferred email)*  
-- Twitter / LinkedIn: `[YourUsername]`  
-- GitHub Discussions / Issues if you want to work together  
+### 🚀 Featured Projects  
+
+- ⚡ **SkillCred Quiz Creator** → *AI-based quiz generator using TypeScript*  
+- 🌿 **MindSpace** → *A mental health awareness & support platform*  
+- 🛠 **Handy Dev Tools** → *Interactive calculators, converters & problem solvers*  
 
 ---
 
-### 💬 Fun facts
-- 🐼 “Lazy Panda” isn’t about being lazy – it's about being efficient!  
-- ☕ Fueled by coffee + problem-solving  
-- 🎮 Gamer at heart when I’m not coding  
+### 🌐 Connect with me  
+
+<p align="center">
+  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-%23EA4335.svg?&style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/your-link"><img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://twitter.com/your-handle"><img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" /></a>
+</p>
 
 ---
 
-### ⚙️ My toolkit
-
-| Category | Technologies & Tools |
-|----------|------------------------|
-| Languages | JavaScript, TypeScript, Java |
-| Frontend | React / Vue, HTML, CSS |
-| Backend | Node.js, Express, REST, GraphQL |
-| Tools | Git, Docker, GitHub Actions |
-| Others | AI / ML basics, Testing (Jest etc.), Responsive Design |
-
----
-
-Thanks for stopping by 👍  
-Let’s build something awesome together!
-
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:00F7FF,100:8A2BE2&section=footer"/>
+</p>
