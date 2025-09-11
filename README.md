@@ -7,7 +7,7 @@
 
 <!-- 3D Contribution Graph -->
 <p align="center">
-  <img src="https://github.com/ashutosh00710/github-readme-activity-graph/blob/main/github-contribution-grid-snake.svg" alt="snake animation" />
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="snake animation" />
 </p>
 
 ---
@@ -35,6 +35,14 @@
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Lazy-Panda78&theme=tokyonight&hide_border=true" height="180em"/>
+</p>
+
+---
+
+### 🧊 3D Contribution Calendar  
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Lazy-Panda78/Lazy-Panda78/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%"/>
 </p>
 
 ---
